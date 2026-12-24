@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi, I'm Lynn
 
-<!--
-**MrJiangL/MrJiangL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack builder based in Singapore. I turn ideas into working
+products with AI agents — product, interface, code and deployment
+in one loop.
 
-Here are some ideas to get you started:
+**Currently building**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[ClaimCheck](https://github.com/MrJiangL/claimcheck)** — paste a
+  social post, get its claims checked against primary sources: what's
+  true, what's exaggerated, and what to do next. Built with Grok.
+  [Live demo](https://mrjiangl.github.io/claimcheck/)
+
+**What I care about**
+
+- Agent workflows that ship real products, not demos
+- Evidence over hype: every conclusion keeps its source
+- Small tools that solve one real problem well
+
+Building in public. Find me on X: [@lynn1c0](https://x.com/lynn1c0)
